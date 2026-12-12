@@ -1,0 +1,11 @@
+--2026-12-12 14:47:18--  https://temukapottery.co.nz/cdn/shop/files/1.jpg?v=1771889965
+Resolving temukapottery.co.nz (temukapottery.co.nz)... 2606:4700:3030::6815:2001, 2606:4700:3030::6815:1001, 104.21.32.1, ...
+Connecting to temukapottery.co.nz (temukapottery.co.nz)|2606:4700:3030::6815:2001|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 280652 (274K) [image/jpeg]
+Saving to: ‘1.jpg?v=1771889965’
+
+1.jpg?v=1771889965                               0%[                                                                                                    ]       0  --.-KB/s               1.jpg?v=1771889965                             100%[===================================================================================================>] 274.07K  --.-KB/s    in 0.1s    
+
+2026-12-12 14:47:19 (2.30 MB/s) - ‘1.jpg?v=1771889965’ saved [280652/280652]
+

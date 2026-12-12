@@ -1,0 +1,16 @@
+---
+title: "Welcome Barbecue"
+from: markdown+emoji
+---
+
+**We are having a welcome barbecue on January 21st in the afternoon. Everyone is invited.**
+
+## Date
+**Thursday January 21st, 2027**
+
+## Details
+- Location: [23 Kererū St. Two Mile Bay](https://maps.app.goo.gl/RE757YSxjpXu7qbc6).
+- Start time: 6:00 P.M.
+- You do not need to bring a plate to share, but you can if you'd like.
+
+That's it!

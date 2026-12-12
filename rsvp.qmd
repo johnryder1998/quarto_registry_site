@@ -1,5 +1,5 @@
 ---
-title: "Please RSVP by September 25th 2026"
+title: "RSVP Form"
 from: markdown+emoji
 fig-cap-location: bottom
 ---

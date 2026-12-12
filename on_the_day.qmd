@@ -1,5 +1,5 @@
 ---
-title: "Wedding Itinerary"
+title: "Wedding Day Itinerary"
 from: markdown+emoji
 ---
 

@@ -16,8 +16,10 @@ website:
     left: 
       - text: "General"
         href: index.qmd
-      - text: "Wedding Itinerary"
+      - text: "Wedding Day Itinerary"
         href: on_the_day.qmd
+      - text: "Welcome Barbecue"
+        href: welcome_bbq.qmd
       - text: "R.S.V.P."
         href: rsvp.qmd
       - text: "John's stag do"

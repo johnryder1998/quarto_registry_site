@@ -11,4 +11,4 @@ from: markdown+emoji
 ## Days events
 See WhatsApp group chat organised by Zach.
 
-After going out on the lake, we will meet the girls [back at our house](https://maps.app.goo.gl/RE757YSxjpXu7qbc6) for a barbecue.
+After going out on the lake, we will meet the girls [back at our house](https://maps.app.goo.gl/RE757YSxjpXu7qbc6) for [a barbecue](welcome_bbq.qmd).

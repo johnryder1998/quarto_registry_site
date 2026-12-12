@@ -34,13 +34,8 @@ Waikato \
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
 
-## Temuka plates x2
-[![Link embedded in image too](https://temukapottery.co.nz/cdn/shop/files/1.jpg?v=1771889965&width=1680)](https://temukapottery.co.nz/products/studio-scandi-27cm-plate-cinnamon-glaze-effect){style="border-radius: 30px;" width=100% fig-align="center"}
-
-[Buy this item](https://temukapottery.co.nz/products/studio-scandi-27cm-plate-cinnamon-glaze-effect){.btn .btn-primary role="button"}
-
-[I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
-
+## ~~Temuka plates x2~~
+![](plates_purchased.jpg){style="border-radius: 30px;" width=100% fig-align="center"}
 
 ## Temuka snack bowls x2
 [![Link embedded in image too](https://temukapottery.co.nz/cdn/shop/files/studio-coupe-16cm-bowl-cinnamon-glaze-effect1.jpg?v=1775084024)](https://temukapottery.co.nz/products/studio-coupe-16cm-bowl-cinnamon-glaze-effect){style="border-radius: 30px;" width=100% fig-align="center"}
@@ -61,8 +56,6 @@ Waikato \
 ## ~~Duvet cover and two pillow cases~~
 ![](Chocolate_Quilt_Cover.jpg){style="border-radius: 30px;" width=100% fig-align="center"}
 
-~~Queen bed size. In colour "chocolate".~~
-
 ## Towels and hand towels
 [![Link embedded in image too](https://www.briscoes.co.nz/media/catalog/product/1/1/1129434002_sku_default_1_9d4c.jpg?auto=webp&format=webply&width=750&fit=cover&quality=70)](https://www.briscoes.co.nz/product/1129434/resene-orla-bath-towel/){style="border-radius: 30px;" width=100% fig-align="center"}
 
@@ -75,15 +68,8 @@ Two in "brown pod" two in "camouflage". So 4 in total. i.e., two towels and two 
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
 
-## Bath Mat
-[![Link embedded in image too](https://www.briscoes.co.nz/media/catalog/product/1/1/1109391005_sku_default_1_1710.jpg?auto=webp&format=webply&width=390&fit=cover&quality=70)](https://www.briscoes.co.nz/product/1109391/resene-aeon-bath-mat/){style="border-radius: 30px;" width=100% fig-align="center"}
-
-In "Brown pod" colour.
-
-[Buy this item](https://www.briscoes.co.nz/product/1109391/resene-aeon-bath-mat/){.btn .btn-primary role="button"}
-
-[I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
-
+## ~~Bath Mat~~
+![](bath_mat_purchased.jpg){style="border-radius: 30px;" width=100% fig-align="center"}
 
 ## Bedside tables x2
 [![Link embedded in image too](https://www.mocka.co.nz/cdn/shop/files/T04256_LowRes_01_e1a77aaa-b46c-4358-ac78-4447517798a5.jpg?v=1764583504&width=768)](https://www.mocka.co.nz/products/blair-bedside-table-walnut){style="border-radius: 30px;" width=100% fig-align="center"}
@@ -116,13 +102,8 @@ We like this one because it only has two buttons. A microwave needs no more than
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
 
-## Towbar Mounted Bike rack 
-[![Link embedded in image too](https://www.velocirax.co.nz/cdn/shop/files/3x_rack.png?v=1761148379&width=1800)](https://www.velocirax.co.nz/products/3x-max){style="border-radius: 30px;" width=65% fig-align="center"}
-
-[Buy this item](https://www.velocirax.co.nz/products/3x-max){.btn .btn-primary role="button"}
-
-[I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
-
+## ~~Towbar Mounted Bike rack~~
+![](towbar_rack_purchased.png){style="border-radius: 30px;" width=65% fig-align="center"}
 
 ## Dining room chairs (6 out of 6 available)
 [![Link embedded in image too](https://nood.co.nz/cdn/shop/files/b026f927849a7c335d24d653021caf61_1296x.jpg?v=1755561851)](https://nood.co.nz/products/barnaby-dining-chair-tan-pu){style="border-radius: 30px;" width=80% fig-align="center"}
