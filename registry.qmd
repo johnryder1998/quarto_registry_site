@@ -67,7 +67,6 @@ Two in "brown pod" two in "camouflage". So 4 in total. i.e., two towels and two 
 
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
-
 ## ~~Bath Mat~~
 ![](bath_mat_purchased.jpg){style="border-radius: 30px;" width=100% fig-align="center"}
 
@@ -77,7 +76,6 @@ Two in "brown pod" two in "camouflage". So 4 in total. i.e., two towels and two 
 [Buy this item](https://www.mocka.co.nz/products/blair-bedside-table-walnut){.btn .btn-primary role="button"}
 
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
-
 
 ## ~~Pasta thingy for KitchenAid~~
 ![](./kitchen_aid_purchased.jpg){style="border-radius: 30px;" width=100% fig-align="center"}
@@ -93,7 +91,6 @@ We like this one because it only has two buttons. A microwave needs no more than
 
 [I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
-
 ## ACME cutlery
 [![](https://acmecups.nz/cdn/shop/files/Artboard8.jpg?v=1749780716)]{style="border-radius: 30px;" width=100% fig-align="center"}
 
@@ -104,15 +101,6 @@ We like this one because it only has two buttons. A microwave needs no more than
 
 ## ~~Towbar Mounted Bike rack~~
 ![](towbar_rack_purchased.png){style="border-radius: 30px;" width=65% fig-align="center"}
-
-## Dining room chairs (6 out of 6 available)
-[![Link embedded in image too](https://nood.co.nz/cdn/shop/files/b026f927849a7c335d24d653021caf61_1296x.jpg?v=1755561851)](https://nood.co.nz/products/barnaby-dining-chair-tan-pu){style="border-radius: 30px;" width=80% fig-align="center"}
-
-The dining room chairs we have now are pretty worn. These new ones would look amazing.
-
-[Buy this item](https://nood.co.nz/products/barnaby-dining-chair-tan-pu){.btn .btn-primary role="button"}
-
-[I've Purchased This Item](https://docs.google.com/forms/d/e/1FAIpQLSeyLZHJW66ewn31h_Bxg0VkBsvwxVIv40VsfSgCTS7C0_PCFQ/viewform?usp=dialog){.btn .btn-primary}
 
 
 ## Basically anything from *Chef's Compliments*
